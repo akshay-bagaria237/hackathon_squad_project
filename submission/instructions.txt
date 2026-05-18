@@ -1,0 +1,16 @@
+To run the Hackathon Squad solution:
+
+1. Compile the C++ code:
+   g++ -O3 -std=c++20 solution.cpp -o solution
+
+2. Run the solver with an input file:
+   ./solution < input.txt > output.txt
+
+The input file should follow the format:
+- N M (Number of coders, number of conflicts)
+- N space-separated skill ratings
+- M lines of conflict pairs (u v)
+
+The output will contain:
+- The total skill rating
+- The list of selected coder IDs
